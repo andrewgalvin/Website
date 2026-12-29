@@ -8,6 +8,26 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
+# andrewgalvin.dev is the one canonical host. The .net domain and the www
+# variants are aliases on the same Netlify site; send them all to the apex.
+[[redirects]]
+  from = "https://www.andrewgalvin.net/*"
+  to = "https://andrewgalvin.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://andrewgalvin.net/*"
+  to = "https://andrewgalvin.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.andrewgalvin.dev/*"
+  to = "https://andrewgalvin.dev/:splat"
+  status = 301
+  force = true
+
 # hashed filenames: cache forever
 [[headers]]
   for = "/assets/*"

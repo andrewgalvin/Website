@@ -1,4 +1,4 @@
-# andrewgalvin.net
+# andrewgalvin.dev
 
 [![CI](https://github.com/andrewgalvin/Website/actions/workflows/ci.yml/badge.svg)](https://github.com/andrewgalvin/Website/actions/workflows/ci.yml)
 

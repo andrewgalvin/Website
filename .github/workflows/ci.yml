@@ -11,7 +11,8 @@ permissions:
 jobs:
   test:
     name: Unit + BDD end-to-end
-    runs-on: ubuntu-latest
+    # pinned: ubuntu-latest is now 26.04, which Playwright 1.60 cannot install chromium on
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
