@@ -8,6 +8,30 @@
 title: Projects
 
 featured:
+  - kicker: Launched December 2026
+    title: SnipePilot
+    body: >-
+      A free eBay auction sniper for iPhone and Chrome. You set the most
+      you'd pay, and it sends the bid in the last few seconds. Bids go
+      straight from your device to eBay, so the login stays with you. If
+      eBay's reply gets lost, it checks where you stand instead of bidding
+      twice, and it stops once you've won as many as you wanted.
+    tags:
+      - iOS
+      - Chrome extension
+      - On-device
+      - Idempotency
+    links:
+      - label: snipepilot.com ↗
+        href: https://www.snipepilot.com
+      - label: App Store ↗
+        href: https://apps.apple.com/app/id6852442436
+      - label: Chrome Web Store ↗
+        href: https://chromewebstore.google.com/detail/snipepilot-last-second-bi/lammphpgfpjnhibjjnehlmhkeegdfdcb
+    figure:
+      number: 3s
+      caption: before close by default, or pick your own
+
   - kicker: Retired · it landed me my current job
     title: Ticket Monitor
     body: >-
